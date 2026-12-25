@@ -1,0 +1,15 @@
+{
+  "fixture": true,
+  "projection": "WA-LCC-m",
+  "vertical_datum": "synthetic, not NAVD88 survey",
+  "tile_x": -117,
+  "tile_z": 39,
+  "row_order": "north to south",
+  "step_m": 1,
+  "samples": 1048576,
+  "missing": 16,
+  "grid_sha256": "878fe06c6f29bef3f08164d27ea7029d12a9c63c862f2aa69fa8ff6675b5e234",
+  "payload_sha256": "c4769000744c34ce87e25e45bed707024b0b7c96f8405a70f07f534b0969afe2",
+  "payload_bytes": 311490,
+  "original_grid_bytes": 2097152
+}
