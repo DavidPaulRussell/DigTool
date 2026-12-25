@@ -1,0 +1,664 @@
+{
+ "schema": "PA-PROVENANCE/1",
+ "status": "assistant development manifest; not an owner attestation; formal acceptance pending",
+ "geo_index_sha256": "3f65baf67dd5361d597921312d4119dfb6db6a9b11745462d2430c9c4dc083b2",
+ "geo_payload_sha256": "c93a0ce423b29f56b2d01b8a71600d444b74266defd0435987e20f49ed7a7179",
+ "geo_compiled_tiles": 2394,
+ "surface_index_sha256": "67aa83234d87d33bf9b242f810a42b31cae0a9a6ccdc7e3559c1efff99b23f33",
+ "surface_payload_sha256": "86880a0a373800164042a33baac5c5d6bc52b65a32acf6499f200a5ec1128aaf",
+ "elevation_sources": [
+  {
+   "file": "USGS_one_meter_x55y530_WA_Western_North_2016.tif",
+   "sha256": "10f89b28ead5bc212b920a3666ed733393314d9a4ac088423f07f6ad3d3cffb4",
+   "tier": "3DEP 1 m lidar"
+  },
+  {
+   "file": "USGS_one_meter_x55y531_WA_Western_North_2016.tif",
+   "sha256": "4dacf2d017ccea2fa08675802aac228e34cd5d2b1ae6925e5404a512eeceac4c",
+   "tier": "3DEP 1 m lidar"
+  },
+  {
+   "file": "USGS_one_meter_x55y532_WA_Western_North_2016.tif",
+   "sha256": "0543a74324f5c0469be6ebbb32dcc618de0655f9e9c6e3c9deff93122a0c3b73",
+   "tier": "3DEP 1 m lidar"
+  },
+  {
+   "file": "USGS_one_meter_x55y533_WA_Western_North_2016.tif",
+   "sha256": "8063435cc81989ce5d06fe2df1e0543ba537626a56a71bb02426d7baff3b0740",
+   "tier": "3DEP 1 m lidar"
+  },
+  {
+   "file": "USGS_one_meter_x56y530_WA_Western_North_2016.tif",
+   "sha256": "3a12a9590b77d4d88263b5d240fa8db55f97941b3336b52d2fe702e4dc0b2f55",
+   "tier": "3DEP 1 m lidar"
+  },
+  {
+   "file": "USGS_one_meter_x56y531_WA_Western_North_2016.tif",
+   "sha256": "2b2ef7e671636b2c93ccff61ee98033af2fdc31db6340cdb82993b24402e875a",
+   "tier": "3DEP 1 m lidar"
+  },
+  {
+   "file": "USGS_one_meter_x56y532_WA_Western_North_2016.tif",
+   "sha256": "ebd6e274a7bbe36784dfda010eac9e378a493be8120d91677f7147fa4713812b",
+   "tier": "3DEP 1 m lidar"
+  },
+  {
+   "file": "USGS_one_meter_x56y533_WA_Western_North_2016.tif",
+   "sha256": "ab27aff2c3220ed2e6b6294a98753e15b98c1bb8e5951aad3edd963e5ab84c06",
+   "tier": "3DEP 1 m lidar"
+  },
+  {
+   "file": "USGS_one_meter_x57y530_WA_Western_North_2016.tif",
+   "sha256": "313617d0f44604290a393b37c59c92ba61f2d6dc5bff13b7a475f2ea9448b426",
+   "tier": "3DEP 1 m lidar"
+  },
+  {
+   "file": "USGS_one_meter_x57y531_WA_Western_North_2016.tif",
+   "sha256": "b4e966b3f69ee910db9532d4ac82df2ea77209f839f921b348b702a9a615e13f",
+   "tier": "3DEP 1 m lidar"
+  },
+  {
+   "file": "USGS_one_meter_x57y532_WA_Western_North_2016.tif",
+   "sha256": "f2885a871e872ea5ec0437f41031fa282e62e1bedd9f91ba6e32f608d61057d9",
+   "tier": "3DEP 1 m lidar"
+  },
+  {
+   "file": "USGS_one_meter_x57y533_WA_Western_North_2016.tif",
+   "sha256": "d5e01188e438fde23389fef67e91acb4812e17f5aabdb983d96836e35bd59d4c",
+   "tier": "3DEP 1 m lidar"
+  },
+  {
+   "file": "USGS_13_n48w123_20261021.tif",
+   "sha256": "23ee8ea838076717326bdb3f6c9d349b3d241ca19d9fe8e92ee191ccd1cf3da0",
+   "tier": "3DEP 1/3 arc-second"
+  },
+  {
+   "file": "USGS_13_n49w123_20240327.tif",
+   "sha256": "fec8c29431bf8ffa5e8a0f16288e906c571965f247038f6bd81805a9f3b0040d",
+   "tier": "3DEP 1/3 arc-second"
+  },
+  {
+   "file": "USGS_13_n48w122_20250813.tif",
+   "sha256": "40bccd5f1252cec0e5fd6f2a15e5a62590e42d43455a61cf1b48bc55784b5c85",
+   "tier": "3DEP 1/3 arc-second"
+  },
+  {
+   "file": "USGS_13_n49w122_20250813.tif",
+   "sha256": "f0c67d4ee5e2ee67e652bd512c590f609ce3c5766a6d38a23fd460abb6804d73",
+   "tier": "3DEP 1/3 arc-second"
+  }
+ ],
+ "elevation_inventory_1m": [
+  {
+   "file": "USGS_one_meter_x55y530_WA_Western_North_2016.tif",
+   "bytes": 420424930,
+   "sha256": "10f89b28ead5bc212b920a3666ed733393314d9a4ac088423f07f6ad3d3cffb4",
+   "crs": "NAD83 / UTM zone 10N",
+   "epsg": 26910,
+   "compound_or_vertical": [],
+   "width": 10012,
+   "height": 10012,
+   "res": [
+    1.0,
+    1.0
+   ],
+   "nodata": -999999.0,
+   "dtype": "float32",
+   "compress": "LZW",
+   "tiled": true,
+   "blocks": [
+    256,
+    256
+   ],
+   "bounds": [
+    549994.0,
+    5289994.0,
+    560006.0,
+    5300006.0
+   ],
+   "wa_lcc_bounds": [
+    -118634.1,
+    57756.2,
+    -108335.0,
+    68055.3
+   ],
+   "files": 1,
+   "scales": [
+    1.0
+   ],
+   "offsets": [
+    0.0
+   ],
+   "tags": {
+    "AREA_OR_POINT": "Area"
+   }
+  },
+  {
+   "file": "USGS_one_meter_x55y531_WA_Western_North_2016.tif",
+   "bytes": 399337011,
+   "sha256": "4dacf2d017ccea2fa08675802aac228e34cd5d2b1ae6925e5404a512eeceac4c",
+   "crs": "NAD83 / UTM zone 10N",
+   "epsg": 26910,
+   "compound_or_vertical": [],
+   "width": 10012,
+   "height": 10012,
+   "res": [
+    1.0,
+    1.0
+   ],
+   "nodata": -3.4028234663852886e+38,
+   "dtype": "float32",
+   "compress": "LZW",
+   "tiled": true,
+   "blocks": [
+    256,
+    256
+   ],
+   "bounds": [
+    549994.0,
+    5299994.0,
+    560006.0,
+    5310006.0
+   ],
+   "wa_lcc_bounds": [
+    -118345.0,
+    67753.6,
+    -108045.5,
+    78053.0
+   ],
+   "files": 1,
+   "scales": [
+    1.0
+   ],
+   "offsets": [
+    0.0
+   ],
+   "tags": {
+    "AREA_OR_POINT": "Area"
+   }
+  },
+  {
+   "file": "USGS_one_meter_x55y532_WA_Western_North_2016.tif",
+   "bytes": 73236806,
+   "sha256": "0543a74324f5c0469be6ebbb32dcc618de0655f9e9c6e3c9deff93122a0c3b73",
+   "crs": "NAD83 / UTM zone 10N",
+   "epsg": 26910,
+   "compound_or_vertical": [],
+   "width": 10012,
+   "height": 10012,
+   "res": [
+    1.0,
+    1.0
+   ],
+   "nodata": -999999.0,
+   "dtype": "float32",
+   "compress": "LZW",
+   "tiled": true,
+   "blocks": [
+    256,
+    256
+   ],
+   "bounds": [
+    549994.0,
+    5309994.0,
+    560006.0,
+    5320006.0
+   ],
+   "wa_lcc_bounds": [
+    -118055.7,
+    77751.2,
+    -107755.9,
+    88051.0
+   ],
+   "files": 1,
+   "scales": [
+    1.0
+   ],
+   "offsets": [
+    0.0
+   ],
+   "tags": {
+    "AREA_OR_POINT": "Area"
+   }
+  },
+  {
+   "file": "USGS_one_meter_x55y533_WA_Western_North_2016.tif",
+   "bytes": 349043382,
+   "sha256": "8063435cc81989ce5d06fe2df1e0543ba537626a56a71bb02426d7baff3b0740",
+   "crs": "NAD83 / UTM zone 10N",
+   "epsg": 26910,
+   "compound_or_vertical": [],
+   "width": 10012,
+   "height": 10012,
+   "res": [
+    1.0,
+    1.0
+   ],
+   "nodata": -999999.0,
+   "dtype": "float32",
+   "compress": "LZW",
+   "tiled": true,
+   "blocks": [
+    256,
+    256
+   ],
+   "bounds": [
+    549994.0,
+    5319994.0,
+    560006.0,
+    5330006.0
+   ],
+   "wa_lcc_bounds": [
+    -117766.2,
+    87749.0,
+    -107466.1,
+    98049.1
+   ],
+   "files": 1,
+   "scales": [
+    1.0
+   ],
+   "offsets": [
+    0.0
+   ],
+   "tags": {
+    "AREA_OR_POINT": "Area"
+   }
+  },
+  {
+   "file": "USGS_one_meter_x56y530_WA_Western_North_2016.tif",
+   "bytes": 269820805,
+   "sha256": "3a12a9590b77d4d88263b5d240fa8db55f97941b3336b52d2fe702e4dc0b2f55",
+   "crs": "NAD83 / UTM zone 10N",
+   "epsg": 26910,
+   "compound_or_vertical": [],
+   "width": 10012,
+   "height": 10012,
+   "res": [
+    1.0,
+    1.0
+   ],
+   "nodata": -3.4028234663852886e+38,
+   "dtype": "float32",
+   "compress": "LZW",
+   "tiled": true,
+   "blocks": [
+    256,
+    256
+   ],
+   "bounds": [
+    559994.0,
+    5289994.0,
+    570006.0,
+    5300006.0
+   ],
+   "wa_lcc_bounds": [
+    -108636.7,
+    57466.9,
+    -98337.5,
+    67766.0
+   ],
+   "files": 1,
+   "scales": [
+    1.0
+   ],
+   "offsets": [
+    0.0
+   ],
+   "tags": {
+    "AREA_OR_POINT": "Area"
+   }
+  },
+  {
+   "file": "USGS_one_meter_x56y531_WA_Western_North_2016.tif",
+   "bytes": 95279682,
+   "sha256": "2b2ef7e671636b2c93ccff61ee98033af2fdc31db6340cdb82993b24402e875a",
+   "crs": "NAD83 / UTM zone 10N",
+   "epsg": 26910,
+   "compound_or_vertical": [],
+   "width": 10012,
+   "height": 10012,
+   "res": [
+    1.0,
+    1.0
+   ],
+   "nodata": -999999.0,
+   "dtype": "float32",
+   "compress": "LZW",
+   "tiled": true,
+   "blocks": [
+    256,
+    256
+   ],
+   "bounds": [
+    559994.0,
+    5299994.0,
+    570006.0,
+    5310006.0
+   ],
+   "wa_lcc_bounds": [
+    -108347.3,
+    67464.1,
+    -98047.9,
+    77763.6
+   ],
+   "files": 1,
+   "scales": [
+    1.0
+   ],
+   "offsets": [
+    0.0
+   ],
+   "tags": {
+    "AREA_OR_POINT": "Area"
+   }
+  },
+  {
+   "file": "USGS_one_meter_x56y532_WA_Western_North_2016.tif",
+   "bytes": 194614758,
+   "sha256": "ebd6e274a7bbe36784dfda010eac9e378a493be8120d91677f7147fa4713812b",
+   "crs": "NAD83 / UTM zone 10N",
+   "epsg": 26910,
+   "compound_or_vertical": [],
+   "width": 10012,
+   "height": 10012,
+   "res": [
+    1.0,
+    1.0
+   ],
+   "nodata": -3.4028234663852886e+38,
+   "dtype": "float32",
+   "compress": "LZW",
+   "tiled": true,
+   "blocks": [
+    256,
+    256
+   ],
+   "bounds": [
+    559994.0,
+    5309994.0,
+    570006.0,
+    5320006.0
+   ],
+   "wa_lcc_bounds": [
+    -108057.9,
+    77461.6,
+    -97758.1,
+    87761.4
+   ],
+   "files": 1,
+   "scales": [
+    1.0
+   ],
+   "offsets": [
+    0.0
+   ],
+   "tags": {
+    "AREA_OR_POINT": "Area"
+   }
+  },
+  {
+   "file": "USGS_one_meter_x56y533_WA_Western_North_2016.tif",
+   "bytes": 357719538,
+   "sha256": "ab27aff2c3220ed2e6b6294a98753e15b98c1bb8e5951aad3edd963e5ab84c06",
+   "crs": "NAD83 / UTM zone 10N",
+   "epsg": 26910,
+   "compound_or_vertical": [],
+   "width": 10012,
+   "height": 10012,
+   "res": [
+    1.0,
+    1.0
+   ],
+   "nodata": -999999.0,
+   "dtype": "float32",
+   "compress": "LZW",
+   "tiled": true,
+   "blocks": [
+    256,
+    256
+   ],
+   "bounds": [
+    559994.0,
+    5319994.0,
+    570006.0,
+    5330006.0
+   ],
+   "wa_lcc_bounds": [
+    -107768.3,
+    87459.2,
+    -97468.1,
+    97759.4
+   ],
+   "files": 1,
+   "scales": [
+    1.0
+   ],
+   "offsets": [
+    0.0
+   ],
+   "tags": {
+    "AREA_OR_POINT": "Area"
+   }
+  },
+  {
+   "file": "USGS_one_meter_x57y530_WA_Western_North_2016.tif",
+   "bytes": 115547375,
+   "sha256": "313617d0f44604290a393b37c59c92ba61f2d6dc5bff13b7a475f2ea9448b426",
+   "crs": "NAD83 / UTM zone 10N",
+   "epsg": 26910,
+   "compound_or_vertical": [],
+   "width": 10012,
+   "height": 10012,
+   "res": [
+    1.0,
+    1.0
+   ],
+   "nodata": -999999.0,
+   "dtype": "float32",
+   "compress": "LZW",
+   "tiled": true,
+   "blocks": [
+    256,
+    256
+   ],
+   "bounds": [
+    569994.0,
+    5289994.0,
+    580006.0,
+    5300006.0
+   ],
+   "wa_lcc_bounds": [
+    -98639.3,
+    57177.4,
+    -88340.3,
+    67476.5
+   ],
+   "files": 1,
+   "scales": [
+    1.0
+   ],
+   "offsets": [
+    0.0
+   ],
+   "tags": {
+    "AREA_OR_POINT": "Area"
+   }
+  },
+  {
+   "file": "USGS_one_meter_x57y531_WA_Western_North_2016.tif",
+   "bytes": 18822926,
+   "sha256": "b4e966b3f69ee910db9532d4ac82df2ea77209f839f921b348b702a9a615e13f",
+   "crs": "NAD83 / UTM zone 10N",
+   "epsg": 26910,
+   "compound_or_vertical": [],
+   "width": 10012,
+   "height": 10012,
+   "res": [
+    1.0,
+    1.0
+   ],
+   "nodata": -999999.0,
+   "dtype": "float32",
+   "compress": "LZW",
+   "tiled": true,
+   "blocks": [
+    256,
+    256
+   ],
+   "bounds": [
+    569994.0,
+    5299994.0,
+    580006.0,
+    5310006.0
+   ],
+   "wa_lcc_bounds": [
+    -98349.9,
+    67174.5,
+    -88050.5,
+    77473.9
+   ],
+   "files": 1,
+   "scales": [
+    1.0
+   ],
+   "offsets": [
+    0.0
+   ],
+   "tags": {
+    "AREA_OR_POINT": "Area"
+   }
+  },
+  {
+   "file": "USGS_one_meter_x57y532_WA_Western_North_2016.tif",
+   "bytes": 469425928,
+   "sha256": "f2885a871e872ea5ec0437f41031fa282e62e1bedd9f91ba6e32f608d61057d9",
+   "crs": "NAD83 / UTM zone 10N",
+   "epsg": 26910,
+   "compound_or_vertical": [],
+   "width": 10012,
+   "height": 10012,
+   "res": [
+    1.0,
+    1.0
+   ],
+   "nodata": -3.4028234663852886e+38,
+   "dtype": "float32",
+   "compress": "LZW",
+   "tiled": true,
+   "blocks": [
+    256,
+    256
+   ],
+   "bounds": [
+    569994.0,
+    5309994.0,
+    580006.0,
+    5320006.0
+   ],
+   "wa_lcc_bounds": [
+    -98060.3,
+    77171.8,
+    -87760.5,
+    87471.6
+   ],
+   "files": 1,
+   "scales": [
+    1.0
+   ],
+   "offsets": [
+    0.0
+   ],
+   "tags": {
+    "AREA_OR_POINT": "Area"
+   }
+  },
+  {
+   "file": "USGS_one_meter_x57y533_WA_Western_North_2016.tif",
+   "bytes": 495874537,
+   "sha256": "d5e01188e438fde23389fef67e91acb4812e17f5aabdb983d96836e35bd59d4c",
+   "crs": "NAD83 / UTM zone 10N",
+   "epsg": 26910,
+   "compound_or_vertical": [],
+   "width": 10012,
+   "height": 10012,
+   "res": [
+    1.0,
+    1.0
+   ],
+   "nodata": -3.4028234663852886e+38,
+   "dtype": "float32",
+   "compress": "LZW",
+   "tiled": true,
+   "blocks": [
+    256,
+    256
+   ],
+   "bounds": [
+    569994.0,
+    5319994.0,
+    580006.0,
+    5330006.0
+   ],
+   "wa_lcc_bounds": [
+    -97770.4,
+    87169.2,
+    -87470.2,
+    97469.4
+   ],
+   "files": 1,
+   "scales": [
+    1.0
+   ],
+   "offsets": [
+    0.0
+   ],
+   "tags": {
+    "AREA_OR_POINT": "Area"
+   }
+  }
+ ],
+ "vertical_datum": "NAVD88 (USGS product statements)",
+ "surface_sources": {
+  "osm": {
+   "zip": "Port-Alder-Realistic-GxSI-Simulation-main.zip",
+   "zip_sha256": "71e9e9e8eb8a02be38f58c9f3b3237c689b89a37a0571ca397f082752c6eb3ee",
+   "member": "data/world/vector_openfreemap.bin",
+   "license": "ODbL (OpenStreetMap), OpenMapTiles schema, OpenFreeMap"
+  },
+  "downloads": [
+   {
+    "url": "https://gis.dnr.wa.gov/site1/rest/services/Public_Geology/100K_Surface_Geology_WA_GeMS/MapServer/11?f=json",
+    "file": "dnr\\layer11.json",
+    "bytes": 53730,
+    "sha256": "2ac69283e4ccc96b06eb73a4d80fb577489487f3a55fb73ab8952c9bae8b2955"
+   },
+   {
+    "url": "https://gis.dnr.wa.gov/site1/rest/services/Public_Geology/100K_Surface_Geology_WA_GeMS/MapServer/11/query?where=1%3D1&geometry=-122.36,47.82,-122.0,48.06&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&outSR=4326&returnGeometry=true&f=geojson",
+    "file": "dnr\\geology100k_units_bbox.geojson",
+    "bytes": 5780372,
+    "sha256": "3bfb58b01071954b3e754ef41722b01314c597682011d2942252b0880ed96d77"
+   },
+   {
+    "url": "https://gis.dnr.wa.gov/site1/rest/services/Public_Geology/100K_Surface_Geology_WA_GeMS/MapServer?f=json",
+    "file": "dnr\\mapserver_100k.json",
+    "bytes": 9607,
+    "sha256": "e9dbad85bdf03c4af49281938ff0d33895b44926dd1f29245a40d1b3ff7fd3f7"
+   },
+   {
+    "url": "https://www.mrlc.gov/geoserver/mrlc_download/NLCD_2021_Land_Cover_L48/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageid=NLCD_2021_Land_Cover_L48&subset=X(-1963619,-1930208)&subset=Y(3024939,3057908)&format=image/geotiff",
+    "file": "nlcd\\nlcd2021_landcover_portalder_bbox.tif",
+    "bytes": 2361300,
+    "sha256": "0eaaac7b94107e6a31c1e78324b0ff0a88669c4d2dfa07e98db5d5c5726f018f"
+   }
+  ]
+ },
+ "labelled_departures": [
+  "Original source rasters are not embedded in geo.dat (would exceed the 1e9 B ceiling); they are retained beside the build with SHA-256 and re-verified offline by this manifest generator, not at runtime.",
+  "Tier precedence: 3DEP 1 m first (overlap disagreements first-file-wins, counted), 3DEP 1/3 arc-second nearest-upsampled fill (not 1 m qualified).",
+  "Hydro-flattened DEM water surfaces kept as heights; no bathymetry. OSM water polygons render as a nominal 2-layer water body over an unsourced bed.",
+  "Context tiles outside the Port Alder frame are horizon-only and not playable when --region-pack is used.",
+  "Block materials: NLCD 2021 (30 m) top layer, WA DNR 1:100k geology subsurface, OSM roads/buildings; LUTs and road widths chosen by assistant (labelled)."
+ ],
+ "generator_sha256": "5f1abd98e14392e8375a4731bb668044317d6757eca11cbc96e90141c7dcad8e"
+}
